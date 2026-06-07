@@ -1,0 +1,14 @@
+# python_ide 프로젝트 설정 (Python 3.12 + pytest)
+#
+# 학습 포인트:
+# - [tool.pytest.ini_options].pythonpath = ["."] 덕분에 tests/ 에서 `from ide...` 로
+#   루트의 ide 패키지를 import 할 수 있다(별도 설치 없이).
+[project]
+name = "python-ide"
+version = "0.1.0"
+description = "학습용 Python IDE frontend engine (lexer -> parser -> analyzer -> features)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

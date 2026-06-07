@@ -1,0 +1,2 @@
+// 루트 프로젝트 이름. 단일 모듈 학습 프로젝트.
+rootProject.name = 'java-ide'

@@ -1,0 +1,17 @@
+# Gradle / Java 빌드 산출물
+build/
+.gradle/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / 툴링 로컬 상태
+.idea/
+.claude/
+
+# OS
+.DS_Store
